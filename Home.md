@@ -16,7 +16,7 @@ This might be optional as there is already a sidebar
 ### [Guild News](linktoguildnews)
 
 ### Guilds
-1. [Guild Basics](1_guildbasics)
+1. [Guild Basics](Guild-Basics)
 2. [Guild Rules](Guild-Rules)
 
 ### Selling
