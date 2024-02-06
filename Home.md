@@ -2,6 +2,8 @@
 
 Introduction
 
+Access this wiki at https://github.com/jfchoii/saints2/wiki
+
 # Table of Contents
 
 ## Introduction
