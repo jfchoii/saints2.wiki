@@ -1,8 +1,6 @@
-# Welcome to the saints wiki!  Landing page, Introduction
+# Welcome to the saints wiki! 
 
-Main page, ToC here
-
-Header
+Introduction
 
 # Table of Contents
 
