@@ -3,7 +3,7 @@ Revised 3/11/23
 
 
 ### New Members
-A warm welcome to you friend! We are very happy you have joined us and we look forward to enjoying the game and guilds with you.
+A warm welcome to you, friend! We are very happy you have joined us and we look forward to enjoying the game and guilds with you.
 
 You may be curious about a lot of things and we have a step by step guide to help you transition into your new community.
 
