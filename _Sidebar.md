@@ -4,6 +4,8 @@
 1. [Welcome New Members](Welcome)
 2. [Step by Step Guide](Step-by-Step-Guide)
 
-## Guild News
+## Guild News (Link?)
 
-## Guild Basics
+## Guilds
+1. [Guild Basics]
+2. [Guild Rules]
