@@ -7,8 +7,8 @@ Header
 # Table of Contents
 
 ## Introduction
-1. [Welcome New Members - Page1](1.Welcome.md)
-2. [Step by Step Guide - Page2](1.Step.md)
+1. [Welcome New Members - Page1](wiki/1.Welcome.md)
+2. [Step by Step Guide - Page2](wiki/1.Step.md)
 
 ## [Guild News](linktoguildnews)
 
