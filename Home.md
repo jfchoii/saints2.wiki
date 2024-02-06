@@ -14,7 +14,7 @@ Header
 
 ## Guilds
 1. [Guild Basics](1_guildbasics.md)
-2. [Guild Rules](2_guildrules.md)
+2. [Guild Rules](1_guildrules.md)
 
 ## Selling
 
