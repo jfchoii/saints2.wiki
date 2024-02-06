@@ -4,26 +4,27 @@ Introduction
 
 Access this wiki at https://github.com/jfchoii/saints2/wiki
 
-# Table of Contents
+## Table of Contents
+This might be optional as there is already a sidebar
 
-## Introduction
+### Introduction
 1. [Welcome New Members](Welcome)
 2. [Step by Step Guide](Step-by-Step-Guide)
 
-## [Guild News](linktoguildnews)
+### [Guild News](linktoguildnews)
 
-## Guilds
+### Guilds
 1. [Guild Basics](1_guildbasics.md)
 2. [Guild Rules](1_guildrules.md)
 
-## Selling
+### Selling
 
-## Benefits
+### Benefits
 
-## Events
+### Events
 
-## Game and Gear
+### Game and Gear
 
-## Reference
+### Reference
 1. Addons
 2. Contacts
