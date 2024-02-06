@@ -7,11 +7,11 @@ Header
 # Table of Contents
 
 ## Introduction
-1. [Welcome New Members - Page1](t1/Page1.md)
-2. [Step by Step Guide - Page2](t1/Page2.md)
+1. [Welcome New Members - Page1](1.Welcome.md)
+2. [Step by Step Guide - Page2](1.Step.md)
 
 ## [Guild News](linktoguildnews)
 
 ## Guilds
-1. [Guild Basics](t3/1_guildbasics.md)
-2. [Guild Rules](t3/2_guildrules.md)
+1. [Guild Basics](1_guildbasics.md)
+2. [Guild Rules](2_guildrules.md)
