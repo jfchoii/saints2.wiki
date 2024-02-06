@@ -9,5 +9,5 @@
 ## Guild News (Link?)
 
 ## Guilds
-1. [Guild Basics](1_guildbasics)
-2. [Guild Rules](1_guildrules)
+1. [Guild Basics](Guild-Basics)
+2. [Guild Rules](Guild-Rules)
