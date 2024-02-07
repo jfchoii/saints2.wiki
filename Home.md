@@ -1,9 +1,12 @@
 # Welcome to the saints wiki! 
 
-Introduction
+Sample pages for testing wiki format. Images and formatting to be added later.
 
-## Discord
-Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  Click on the invite link here: https://discord.gg/8KybyjS
+Access this wiki at https://github.com/jfchoii/saints2/wiki
+
+# Introduction
+
+TBA
 
 ## To New Members
 A warm welcome to you, friend! We are very happy you have joined us and we look forward to enjoying the game and guilds with you.
@@ -16,11 +19,12 @@ Progression is a step by step process where you become more informed, more skill
 
 With you in mind, we have created a [[Step by Step Guide]] for you to follow to help your progression to be fun and challenging.
 
+
+## Discord
+Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  Click on the invite link here: https://discord.gg/8KybyjS
+
 ## Overview
 
-Sample pages for testing wiki format. Images and formatting to be added later.
-
-Access this wiki at https://github.com/jfchoii/saints2/wiki
 
 ## [Guild Handbook](Guild-Handbook)
 
