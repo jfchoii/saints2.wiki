@@ -22,9 +22,6 @@ Conversion notes:
 
 Revised 5/7/22
 
-# Guild Handbook
-
-
 > "There is no power for change greater than a community discovering what it cares about." – Margaret J. Wheatley
 
 **Welcome! We are glad you are here and would love to share a little insight about your new community.** 
