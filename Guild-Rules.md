@@ -14,6 +14,7 @@ https://docs.google.com/document/d/1rp_pVRRXvZ2BXGOiyGOW-onJpkdIC58iPyMuOpVEZUk/
 2. Trade
 3. Absences (Consolidate with absences document)-->
 
+Also see [[Absences]] and [[Sales Handbook]]
 
 (Editor's comment: Isn't this in the handbook?)
 ## DA RULES 
