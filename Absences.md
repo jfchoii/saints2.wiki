@@ -1,6 +1,6 @@
 https://docs.google.com/document/d/1xi6dSl0g3fEhIgxGEC1hwZ3U0P7VRY2l-6jZoVeZzR4/edit
 
-(EN: Should this be consolidated into Guild Rules? Can link to it using Guild-Rules#Absences or something like that if we do.)
+<!-- (:warning: EN: Should this be consolidated into Guild Rules? Can link to it using Guild-Rules#Absences or something like that if we do.) -->
 
 > “No distance of place or lapse of time can lessen the friendship of those who are thoroughly persuaded of each other’s worth.” - Robert Southey
 
