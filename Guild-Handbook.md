@@ -161,7 +161,7 @@ Want to find out if you can answer the basic questions that we hope you now know
 There is no pass or fail here - it is multiple choice and you can’t move to the next question until you pick the correct answer.  You can take the quiz as many times as you want.  There is no grading and the only thing we know is if you took the test or not.
 
 
-##   Guild Quiz  [https://forms.gle/ksRt3FR1xCmgdJFb6](https://forms.gle/ksRt3FR1xCmgdJFb6)
+##   Guild Quiz  ([Google Form](https://forms.gle/ksRt3FR1xCmgdJFb6))
 
 If you take a quiz, then you have learned what is necessary to become a True Saint and can now go through the Rite of Passage!  Contact any officer in discord or in game to schedule this elite and fun event and find out what is in the guild hall basement, (dungeon)!
 
