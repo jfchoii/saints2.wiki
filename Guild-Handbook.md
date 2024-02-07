@@ -145,7 +145,7 @@ How much is your part?  We are saying that this amount is 20k per week in income
 Is this a requirement?  No, it is not.  You can make a lot more if you want to. \
 You can also make less, but please know that you are hurting the guild if you don’t make an alternative contribution like a donation to compensate.
 
-There are many combinations of ways to make income besides sales alone.  We have a calculator that will allow you to play with the right combinations for you. ([Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing)  
+There are many combinations of ways to make income besides sales alone.  We have a calculator that will allow you to play with the right combinations for you. ([Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing))
 
 Also, don’t forget to buy a lottery ticket (BIG Payouts) The Monster lottery can have a jackpot from 1 to 6 million! If you would like to know how to participate in our lottery, check [[Guild Lotteries]]
 
