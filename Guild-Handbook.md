@@ -41,7 +41,7 @@ We are all capable and worthy people \
 Help others become the best they can be \
 We are here to have fun \
 Be adults with maturity, but let the kid inside shine  \
-Dwell in an environment of trust  \
+Dwell in an environment of trust  
 
 ## Simply Stated Guild Rules
 
