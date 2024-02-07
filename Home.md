@@ -42,7 +42,7 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 - [[Guild Home]]
 - [[Crown Exchange]]
 - [[Rite of Passage]]
-- [[Guild Lottery]]
+- [Guild Lottery](Guild-News#Monster-Lottery)
 - [[Awards and Prizes]]
 - [[Guild Credits]]
 ### Reference
