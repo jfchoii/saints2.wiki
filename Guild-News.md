@@ -11,4 +11,4 @@ Trader flip occurs every Tuesday at 3:00 pm EST or EDT depending on  daylight sa
 Here we have a picture of several members hanging around our traders to see if we won our bids.  It is also announced in guild chat.
 
 ### Visit Our [EVENT-SIGNUP](https://discord.com/channels/585172092119547925/915058499711533137) Page on Discord to check out our newest events and join us in adventuring! 
-Ask @Jedu512 if you are not in discord:
+Ask @Jedu512 if you are not in discord.
