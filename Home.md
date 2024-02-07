@@ -4,6 +4,8 @@ Access this wiki at https://github.com/jfchoii/saints2/wiki
 
 This is currently being edited by @pangiokuhlii.
 
+This may be the home for static information related to the guild. Information that is constantly updated may be links to sheets/docs.
+
 Planned and suggested edits:
 1. Import contents of Google docs into wiki
 2. Find a nice theme
