@@ -14,6 +14,7 @@ Planned and suggested edits:
 7. Edit text so it is less verbose and easy for members to read and navigate
 8. Remove redundant information, consolidate information
 9. Hype up the guild lottery & rewards for donations
+10. Find a way to make this document more private. Otherwise, more private info may be linked as static google docs.(Guild News)
 
 
 # Introduction
