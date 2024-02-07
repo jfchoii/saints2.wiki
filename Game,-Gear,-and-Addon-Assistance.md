@@ -3,20 +3,21 @@ https://docs.google.com/document/d/1i3shWjiAahJGDNV_0fKYMIkKm4QmjxxFcpF7ToYdfx4/
 Game & Gear Assistance (including Addons)
 
 Oct 10th, 2021
-[Overview](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.j2msb21omv1m)
-[Be knowledgeable](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.2u7wfo51jagj)
-[Understand how to interpret a parse and the tools available to help](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.lbr8tc8j7w4f)
-[Be knowledgeable of game content and/or resources available for guild members to use to learn](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.7dlvrur90g06)
-[Be approachable](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.jplcq9c0ce7z)
-[Be flexible with game advice and understand the goals of the person you are helping](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.9h48hq68jnom)
-[Intro Videos](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.z7fcktisazbs)
-[Game mechanics, builds and more](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.vgjk8fa5auwh)
-[Set and skill resources](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.oyr0t1nekdkm)
-[PVP builds](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.7jgapqwiv2kr)
-[Parses (and more build ideas) - also great sources for PTS test results](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.88vxw4970a5o)
-[Addons](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.t70qv86i35ea)
-[My Addons](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.xowv13kb9i9k)
-Overview
+[Overview](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.j2msb21omv1m) \
+[Be knowledgeable](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.2u7wfo51jagj) \
+[Understand how to interpret a parse and the tools available to help](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.lbr8tc8j7w4f) \
+[Be knowledgeable of game content and/or resources available for guild members to use to learn](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.7dlvrur90g06) \
+[Be approachable](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.jplcq9c0ce7z) \
+[Be flexible with game advice and understand the goals of the person you are helping](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.9h48hq68jnom) \
+[Intro Videos](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.z7fcktisazbs) \
+[Game mechanics, builds and more](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.vgjk8fa5auwh) \
+[Set and skill resources](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.oyr0t1nekdkm) \
+[PVP builds](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.7jgapqwiv2kr) \
+[Parses (and more build ideas) - also great sources for PTS test results](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.88vxw4970a5o) \
+[Addons](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.t70qv86i35ea) \
+[My Addons](https://docs.google.com/document/d/e/2PACX-1vToFf2jOuISDt0TnpnSypuDftLm12WgBDu-RUWnpZQkF_nRD-sEcD_f64JS_tCqe5EeHZEvKxlGKvZb/pub#h.xowv13kb9i9k) \
+
+## Overview
 This document describes the different types of game knowledge that is often requested by guild members when asking for help.  The game and its mechanics can get complex at times, therefore it is unlikely anyone will be able to provide expert level assistance without referring to jobs aids.  This document provides a list of key game mechanics and some suggestions on where to go for updated information on them for different playstyles.  It is also important to note that players come in a range of different playstyles, so when providing game advice, it is first important to understand their game goals and playstyle before providing recommendations.  For example, a progression meta would be completely inefficient if the player mostly played solo or PVP, etc.  Also worth noting that players have vastly different time commitments to the game and ability or willingness to understand the intricacies of the game.  Essentially, it is important to note whether or not they are a casual gamer or have end game goals.
 Here are some general guidelines for providing game assistance to guild members.  Note - this document does not describe the game mechanic as there are several sites that already do that very well.  I linked them at the end of the document for reference.
 Be knowledgeable
