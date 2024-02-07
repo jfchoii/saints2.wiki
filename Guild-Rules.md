@@ -12,7 +12,7 @@ https://docs.google.com/document/d/1rp_pVRRXvZ2BXGOiyGOW-onJpkdIC58iPyMuOpVEZUk/
 :warning: EN: I propose splitting this into
 1. Guild house rules (everything for discord, ranks, )
 2. Trade
-3. Absences
+3. Absences (Consolidate with absences document)
 
 
 (Editor's comment: Isn't this in the handbook?)
