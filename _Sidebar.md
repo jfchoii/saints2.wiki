@@ -14,8 +14,8 @@
 
 
 ## Information
-[[Sales Handbook]]
-[[Game, Gear, and Addon Assistance]]
+[[Sales Handbook]] \
+[[Game, Gear, and Addon Assistance]] \
 [[Crown Exchange]]
 
 ## Resources
