@@ -2,7 +2,7 @@
 
 Access this wiki at https://github.com/jfchoii/saints2/wiki
 
-This is currently being edited by @pangiokuhlii. 
+This is currently being edited by @pangiokuhlii. She accepts in-game tips.
 
 Planned and suggested edits:
 1. Import contents of Google docs into wiki
