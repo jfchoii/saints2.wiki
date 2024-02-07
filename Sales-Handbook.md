@@ -20,6 +20,7 @@ At the bank, press E to interact with the NPC banker. You will see options to us
 No one wants to pay too much for something they need but unfortunately a lot of people try to squeeze every penny they can get out of things they sell and then they wait . . . and wait . . . and wonder why it doesn’t sell.  The customers are over at the other guild buying things left and right because they THINK they are getting bargains.
 
 Guilds in very good trading locations can sell your items almost as fast as you can list them if you price at a very good bargain.  However, there are  pros and cons to selling low.  You must be willing to ensure that you have enough items to continuously keep your store stocked and be willing to keep listing them every day.  People that sell millions usually fully stock their stores 2 to 4 times a day and that means having about 100 items to sell every day and that is a lot.  Not everyone has that much time to dedicate to selling or finding things to sell.
+
 Every person needs to find a happy medium of how many items they can get and how often they can stock their stores and still have a lot of time to play the game.  
 
 > **TIP**:  We believe in pricing according to how you can adequately manage your selling on a weekly basis.  Can you sell everyday, once a week or somewhere in between.  Accordingly, if you know the high and low price for an item, you should price it so that it will sell within your time frame.  It does take a little practice to tweak it to fit your style, but it can easily be done.
@@ -30,8 +31,9 @@ The easiest tool is to simply ask for a price check while in guild chat.  Right 
 
 The first very simple tool is a report that is made by the guild called the Sales lookup report.  It has limitations, but it has the advantage of being easy.  Just select the item you want to sell and it will list all sales made for the previous week and every price that it sold for.  This will give you the highs and lows of what was actually sold, but this report is not dynamic and can be up to a week behind on current prices.
 
-The look up report can be found in discord under the category of Sales and then sales reports.  Here’s an example of St Elsweyr’s Sales lookup report:  [Final STE Sales Look Up 8/24/21](https://docs.google.com/spreadsheets/d/1BahnbbeHbUPSDaehM5iHxLMG2t_fIINeVF_Ku_TmFfY/edit?usp=sharing)
-Here's an example of St Greymoor’s Sales lookup report:[Final STG Sales Look Up 8/24/21](https://docs.google.com/spreadsheets/d/1VSD6yXph6k4_pqrtPqmIUVrmzt7bYTA81MIR0ap4i0k/edit?usp=sharing)
+The look up report can be found in discord under the category of Sales and then sales reports.  Here’s an example of St Elsweyr’s Sales lookup report:  [Final STE Sales Look Up 8/24/21](https://docs.google.com/spreadsheets/d/1BahnbbeHbUPSDaehM5iHxLMG2t_fIINeVF_Ku_TmFfY/edit?usp=sharing) \
+Here's an example of St Greymoor’s Sales lookup report:[Final STG Sales Look Up 8/24/21](https://docs.google.com/spreadsheets/d/1VSD6yXph6k4_pqrtPqmIUVrmzt7bYTA81MIR0ap4i0k/edit?usp=sharing) 
+
 Next there are addons that not only provide you with help in pricing but they have additional features.
 Master Merchant (MM) is an addon that provides very similar reports as the Guild Sales Lookup reports and the prices are also from ACTUAL amounts that have been sold.  We have a separate document that explains the [[Master Merchant Setup]].
 
@@ -67,48 +69,34 @@ The guild has an event called Farming Olympics, which is a great event to test y
 ## Crafting
 There are two ways to sell using your maximized crafting skills.  
 1. Crafting things like furnishings, glyphs, food, drink and potions and gear to sell.  
-	There is not much profit to be made in furnishings unless it is very rare or a brand new 
-	item in demand for a short time.  
-	Other things like glyphs, food, drink, potions and gear can make small profits and may 
-	be the best way to start in crafting if you do not have multiple crafting characters.	
-	Always study the history of what sells and for how much before you choose to craft.
 
+There is not much profit to be made in furnishings unless it is very rare or a brand new item in demand for a short time.  \
+Other things like glyphs, food, drink, potions and gear can make small profits and may be the best way to start in crafting if you do not have multiple crafting characters. Always study the history of what sells and for how much before you choose to craft.
 
- 
 2.  Create multiple crafting characters and do all seven daily writs and all surveys that you get from this.  This method is our recommendation.
-If you do daily crafting writs, you will get occasional gold mats, ornate items to resell and
-	occasional surveys that will give you more raw materials per node than normal.
+If you do daily crafting writs, you will get occasional gold mats, ornate items to resell and occasional surveys that will give you more raw materials per node than normal.
 With only one character crafting daily, the amounts that  you can make are meager, but               much more can be made by having multiple characters crafting daily writs.
-	TIP:  Having multiple characters that do daily crafting writs will increase the gold
-	you make and give you more gold mats and materials to sell.
-For example:  I have 18 additional characters that each do daily crafting.  On average, 
-it takes 2 minutes to do all 7 crafting writs (enchanting, jewelry, clothing, provisioning, 
-blacksmithing, woodworking and alchemy) per character.  With screen loading times, it 
-takes approximately one hour per day to do the writs for all 18 characters.  In exchange 
-for one hour of my time every day, I usually make 4 to 5 million per week which is all profit less the store taxes:
-$600,000 gold for doing the writs
-	$35,000 in jewelry intricates and ornates sold in the guild store
-	About 80 glyphs that I deconstruct to get the materials or help other players level
-Approximately 75 Master Writs to sell or utilize to get more valuables to sell
-$3 Million in gold mats sold in the guild store from crafting only
-$1 to 2 Million in gold mats sold in the guild store from refining raw materials from surveys.
-Enough refined materials to pay for the cost of crafting the writs each day.
-Plus I gain 2 XP points every day just for crafting if I use basic XP scrolls.
-	
-This assumes all crafters are at a minimum of CP160 and have fully leveled each 
-	crafting skill to the maximum of 50 points.
+> TIP:  Having multiple characters that do daily crafting writs will increase the gold you make and give you more gold mats and materials to sell.
+>For example:  I have 18 additional characters that each do daily crafting.  On average, it takes 2 minutes to do all 7 crafting writs (enchanting, jewelry, clothing, provisioning, blacksmithing, woodworking and alchemy) per character.  With screen loading times, it 
+takes approximately one hour per day to do the writs for all 18 characters.  In exchange for one hour of my time every day, I usually make 4 to 5 million per week which is all profit less the store taxes:
+> - $600,000 gold for doing the writs
+> - $35,000 in jewelry intricates and ornates sold in the guild store
+> - About 80 glyphs that I deconstruct to get the materials or help other players level
+> - Approximately 75 Master Writs to sell or utilize to get more valuables to sell
+> - $3 Million in gold mats sold in the guild store from crafting only
+> - $1 to 2 Million in gold mats sold in the guild store from refining raw materials from surveys.
+> - Enough refined materials to pay for the cost of crafting the writs each day.
+> - Plus I gain 2 XP points every day just for crafting if I use basic XP scrolls.
+> This assumes all crafters are at a minimum of CP160 and have fully leveled each crafting skill to the maximum of 50 points.
 
-	Not all people can afford to dedicate one hour every day and that is fine but this gives
-	you a base point on how to calculate your time and associated sales and profits.
-Tip: Invaluable addons for daily crafting are Dolgubon’s Lazy Writ Crafter, CraftStore, Potion Maker and ESO Master Recipe List.
-Speed is another convenience in crafting to minimize your time to craft and collect
-materials from the surveys.  Using the Ring of the Wild Hunt is invaluable in this and can be obtained by reaching a level 7 in antiquities.  Information on how to obtain this ring can be found at 
-https://arzyelbuilds.com/ring-of-the-wild-hunt-guide-ring-of-the-wild-hunt-leads-location/
+Not all people can afford to dedicate one hour every day and that is fine but this gives you a base point on how to calculate your time and associated sales and profits.
+
+> Tip: Invaluable addons for daily crafting are Dolgubon’s Lazy Writ Crafter, CraftStore, Potion Maker and ESO Master Recipe List.
+
+Speed is another convenience in crafting to minimize your time to craft and collect materials from the surveys.  Using the [Ring of the Wild Hunt](https://arzyelbuilds.com/ring-of-the-wild-hunt-guide-ring-of-the-wild-hunt-leads-location/) is invaluable in this.
 
 
-Champion point allocation is also very important to help increase your odds in refining 
-and collecting.  Allcast has an excellent site for teaching you how to do daily writs
-https://alcasthq.com/eso-crafting-writs-guide/  and also has advice on assigning 
+Champion point allocation is also very important to help increase your odds in refining and collecting.  Alcast has an excellent site for teaching you how to do daily writs https://alcasthq.com/eso-crafting-writs-guide/ and also has advice on assigning 
 champion points.
 
 Crafting Certification:
