@@ -4,7 +4,7 @@ Access this wiki at https://github.com/jfchoii/saints2/wiki
 
 This is currently being edited by @pangiokuhlii. 
 
-Planned and suggested edits
+Planned and suggested edits \
 1. Import contents of Google docs into wiki
 2. Find a nice theme
 3. (Need help with this) Host images offsite (Imgur or other) for linking in the pages 
