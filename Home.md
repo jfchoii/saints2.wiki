@@ -44,6 +44,10 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 - [[Guild Lottery]]
 - [[Awards and Prizes]]
 - [[Guild Credits]]
+### Reference
+- [[Games, Gear, and Addon Assistance]]
+- [[Sales Handbook]]
+- [[Master Merchant Setup]]
 
 ## Discord
 Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  
@@ -80,8 +84,3 @@ This might be optional as there is already a sidebar
 ### Events
 
 ### 
-
-### Reference
-1. [[Game,-Gear, and Addon Assistance]]
-2. Contacts
---->
