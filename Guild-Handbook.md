@@ -29,6 +29,14 @@ Revised 5/7/22
 
 **Welcome! We are glad you are here and would love to share a little insight about your new community.** 
 
+## Quick links
+* [Discord](Link to discord)
+* [[Guild Basics]]
+* [[Guild Rules]]
+* [[Sales Handbook]]
+* [[Absences]]
+* [[Game, Gear, and Addon Assistance]]
+
 ### Guild Philosophy 
 
 Always remember you are playing with real people - Don’t hide behind a screen \
@@ -39,9 +47,7 @@ We are here to have fun \
 Be adults with maturity, but let the kid inside shine  \
 Dwell in an environment of trust  
 
-## Simply Stated Guild Rules
-
-[[Guild Rules]]
+## Simply Stated [[Guild Rules]]
 
 The rules apply to **everyone** and they are enforced.
 
@@ -63,26 +69,26 @@ For our members that cannot join us on Discord, We have a new document to help e
 
 No problem, you should find a few answers to the basics here,.
 
-[[Guild News]] For our members that cannot be on discord.
+<!-- [[Guild News]] For our members that cannot be on discord. -->
 
 
 ## How we help each other
 ### What we offer
-An outstanding guild hall with more amenities than you can imagine ([[Guild Home]]) \
-A helpful management team (][Jobs Held]])  \
-A helpful and extremely friendly community \
-A Crown Exchange Program: See [[Crown Exchange]] \
-Sales Help: See [[Sales Handbook]] \
-Crafting Services 
-[[Game and Gear Assistance]] \
-Events every week \
-> See (Discord: category=Events/event-announcements) and (Discord: category=Events/events-impromptu) or [Guild News](Guild-News) \
-Vampire or Werewolf Bites (Discord Category Guild Services/bite-me channel) 
+* An outstanding guild hall with more amenities than you can imagine ([[Guild Home]]) 
+* A helpful management team (][Jobs Held]])  
+* A helpful and extremely friendly community 
+* A Crown Exchange Program: See [[Crown Exchange]] 
+* Sales Help: See [[Sales Handbook]] 
+* Crafting Services 
+* [[Game and Gear Assistance]] 
+* Events every week 
+> See (Discord: category=Events/event-announcements) and (Discord: category=Events/events-impromptu) or [Guild News](Guild-News) 
 
-Free Awards and Prizes every week, approximate value of 1 million  \
-Lottery  (link) \
-Documentation and Videos on the Game, Builds and Addons (link?) \
-Guild News, Events and Reporting ([[Guild News]])
+* Vampire or Werewolf Bites (Discord Category Guild Services/bite-me channel) 
+* Free Awards and Prizes every week, approximate value of 1 million  
+* Lottery  (link) \
+* Documentation and Videos on the Game, Builds and Addons (link?) 
+* Guild News, Events and Reporting ([[Guild News]])
 
 
 We are always open to suggestions on better ways to improve and serve you. 
@@ -102,7 +108,7 @@ Stay active in the game but if real life temporarily forces you away, know how t
 Volunteer a little time to help others or the guild \
 Always keep spirits high! 
 
-## To us, performance is doing your part for the whole.   \
+## To us, performance is doing your part for the whole.  
 It is friendliness,  \
 it is helpfulness,  \
 it is sales,  \
