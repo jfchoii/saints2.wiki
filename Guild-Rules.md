@@ -23,7 +23,8 @@ https://docs.google.com/document/d/1rp_pVRRXvZ2BXGOiyGOW-onJpkdIC58iPyMuOpVEZUk/
 1. Mind Your Manners 
    - Be respectful, don’t demand anything or beg by asking members for free items and remember to say please and thank you. Treat and be treated with kindness and respect for each other. Remember this is just a game, but the players are real people. 
 1. Manage Conflict  
-   - 500, 1,000 or 1,500  friends can never avoid having a disagreement about something at some point in time.  However, you can agree to disagree and you can control how you express yourself and keep it  private. However, there are some actions that cannot be excused and for those instances, we  want you to report such actions to any officer. Please try to manage conflict by taking the challenge to find the good in all people and tell them what you found.
+   - 500, 1,000 or 1,500  friends can never avoid having a disagreement about something at some point in time.  However, you can agree to disagree and you can control how you express yourself and keep it  private. However, there are some actions that cannot be excused and for those instances, we  want you to report such actions to any officer. Please try to manage conflict by taking the challenge to find the good in all people and tell them what you found. \
+\
    > “I don’t like that man, I must get to know him better” - Abraham Lincoln
    - Our community is friendly, kind, helpful and drama free with true guild spirit.  We expect that you will contribute to this great environment and avoid any derogatory behavior and comments.  Please do not subject yourself or others to gossip or attempt to influence other members to  agree with you. We all have a right to our own opinion and unless asked, keep yours private.
 1. Guild Chat AND Discord Channels  
