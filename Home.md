@@ -1,15 +1,15 @@
 # Welcome to the saints wiki! 
 
+Access this wiki at https://github.com/jfchoii/saints2/wiki
+
 This is currently being edited by @pangiokuhlii. Planned and suggested edits include: 
 1. Import contents of Google docs into wiki
 2. Find a nice theme
 3. (Need help with this) Host images offsite (Imgur or other) for linking in the pages 
 4. Restore formatting where relevant (Like in [[Crown Exchange]] for example)
 5. Restructure documentation to emphasize trading help and assistance (addons, pricing, farming, flipping, crafting, etc)
+6. Find hosting so that we don't have to use the current URL tied to my github
 
-Sample pages for testing wiki format. Images and formatting to be added later.
-
-Access this wiki at https://github.com/jfchoii/saints2/wiki
 
 # Introduction
 
