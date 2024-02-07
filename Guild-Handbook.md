@@ -33,7 +33,7 @@ Revised 5/7/22
 * [Discord](Link to discord)
 * [[Guild Basics]]
 * [[Guild Rules]]
-* [[Members and Team]]
+* [[Ranks and Roles]]
 * [[Sales Handbook]]
 * [[Absences]]
 * [[Game, Gear, and Addon Assistance]]
