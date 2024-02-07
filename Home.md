@@ -17,13 +17,13 @@ This might be optional as there is already a sidebar
 
 ### Introduction
 1. [Welcome New Members](Welcome)
-2. [Step by Step Guide](Step-by-Step-Guide)
+2. [[Step by Step Guide]]
 
 ### [Guild News](linktoguildnews)
 
 ### Guilds
-1. [Guild Basics](Guild-Basics)
-2. [Guild Rules](Guild-Rules)
+1. [[Guild Basics]]
+2. [[Guild Rules]]
 
 ### Selling
 
@@ -31,8 +31,8 @@ This might be optional as there is already a sidebar
 
 ### Events
 
-### Game and Gear
+### 
 
 ### Reference
-1. Addons
+1. [[Game,-Gear, and Addon Assistance]]
 2. Contacts
