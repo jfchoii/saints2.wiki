@@ -10,7 +10,7 @@ https://docs.google.com/document/d/1rp_pVRRXvZ2BXGOiyGOW-onJpkdIC58iPyMuOpVEZUk/
 > "People will forget what you said, people will forget what you did, but  people will never forget how you made them feel." -Maya Angelou 
 
 :warning: EN: I propose splitting this into
-1. Guild house rules (everything for discord)
+1. Guild house rules (everything for discord, ranks, )
 2. Trade
 3. Absences
 
