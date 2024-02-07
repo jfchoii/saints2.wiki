@@ -34,14 +34,26 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 
 ## Information
 ### [[Guild Handbook]]
+### [Members and Team](Jobs Held)
 ### [[Sales Handbook]]
+### Benefits
+- [[Guild Home]]
+- [[Crown Exchange]]
+- [[Rite of Passage]]
+- [[Guild Lottery]]
+- [[Awards and Prizes]]
+- [[Guild Credits]]
 
 ## Discord
 Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  
 
 Invite link here: https://discord.gg/8KybyjS
 
-## Overview
+## Reference
+[[Games, Gear, and Addon Assistance]]
+[[Sales Handbook]]
+[[Master Merchant Setup]]
+
 
 
 
