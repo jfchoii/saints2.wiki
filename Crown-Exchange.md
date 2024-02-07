@@ -2,51 +2,9 @@ https://docs.google.com/document/d/12pdtGuxgblC3QLYpwusw2w2sUNJwt43xOQNeET8pi84/
 
 Revised 6/8/22
 
-<!-----
-
-You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
-* ERRORs: 0
-* WARNINGs: 0
-* ALERTS: 4
-
-Conversion time: 1.202 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β35
-* Tue Feb 06 2024 20:17:08 GMT-0800 (PST)
-* Source doc: Copy of Crown Exchange
-* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server. NOTE: Images in exported zip file from Google Docs may not appear in  the same order as they do in your doc. Please check the images!
-
------>
-
-
-<p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 0; ALERTS: 4.</p>
-<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  gd2md-html alert:  for specific instances that need correction.</ul>
-
-<p style="color: red; font-weight: bold">Links to alert messages:</p><a href="#gdcalert1">alert1</a>
-<a href="#gdcalert2">alert2</a>
-<a href="#gdcalert3">alert3</a>
-<a href="#gdcalert4">alert4</a>
-
-<p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
-
-
-		 \
-Revised 6/8/22
 
 _"Trust is like love. It can’t be seen, but its value is immeasurable." – **Frank Sonnenberg** _
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-![alt_text](images/image1.jpg "image_tooltip")
 
 # Crown Exchange Program for all Saint’s Guilds
 
@@ -65,10 +23,7 @@ To ensure that the Crown Exchange remains scam-free for our guild members, Broke
 
 **Reaction or Emotes Used for Crown Exchange**
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+(Put key here)
 
 
 ## BUYERS 
@@ -94,13 +49,7 @@ This format can be understood as follows:
 
 Note: The reserved words @Exchange and @Broker will send a notification to interested parties that a new order has been placed.
 
-Sellers will pick up your order request by reacting with the Seller emote 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.jpg "image_tooltip")
- to the order request. You may reach out to Sellers by either a DM (Direct Message) or @sellername on the [# appointments](https://discordapp.com/channels/585172092119547925/854085490638979092) channel to arrange a time convenient to both of you so that the Crown Exchange may occur.
+Sellers will pick up your order request by reacting with the Seller emote to the order request. You may reach out to Sellers by either a DM (Direct Message) or @sellername on the [# appointments](https://discordapp.com/channels/585172092119547925/854085490638979092) channel to arrange a time convenient to both of you so that the Crown Exchange may occur.
 
 Buyers and Sellers may negotiate a different rate for the Crown Exchange as long as the rate is not higher or lower than the range set by the Guild.
 
@@ -117,13 +66,7 @@ After your order is completed, please **DO NOT delete** your order request!  Hea
 
 **To sell crowns, please go to the #crown-exchange channel and scroll up to the top of the page. Please prioritize selling crowns to guild members who have posted earlier (and therefore have waited longer) and those who are buying items that are time limited, where the items are only in the Crown Store for a limited time and will be indicated by the **CLOCK** emote that Brokers will put on the order request.
 
-Please tag the order request you wish to fulfill by reacting with the Seller 
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.jpg "image_tooltip")
- emote. Once you do, you may reach out to the Buyer via DM or by their @ name on the #appointments channel to arrange a time convenient to both of you. 
+Please tag the order request you wish to fulfill by reacting with the Seller emote. Once you do, you may reach out to the Buyer via DM or by their @ name on the #appointments channel to arrange a time convenient to both of you. 
 
 If you tag a request that is available for a limited time only (indicated by the CLOCK emote), kindly ensure that you will be available (preferably within 24 hours of accepting the request) to at least respond to the Buyer and/or Broker to arrange a time to do the crown exchange. The crown exchange transaction can occur outside of this 24 hour (if the item isn't due to expire by then) but at least be available to communicate with the Buyer and/or Broker within that time. 
 
