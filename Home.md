@@ -6,7 +6,7 @@ Access this wiki at https://github.com/jfchoii/saints2/wiki
 
 # Introduction
 
-TBA
+TBA -- Migrate saints info center here? https://docs.google.com/document/d/11WGFPT37VFWoyjmTzDjWOHQcPMAsb82RIPQM3LJiZhQ/edit
 
 ## To New Members
 A warm welcome to you, friend! We are very happy you have joined us and we look forward to enjoying the game and guilds with you.
