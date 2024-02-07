@@ -1,9 +1,6 @@
 https://docs.google.com/document/d/1Ya--wxek0lmDgQUdEcC-dWvPwt0e-BrkUMx_tGn1Pik/edit?usp=sharing
 
-JOBS/Contacts Held in the Guilds
-
 :warning: EN: Edit colors
-EN: Instead of "Jobs Held" how about "The Saints Team" or something like that?
 
 1/14/23
 
@@ -38,9 +35,11 @@ EN: Instead of "Jobs Held" how about "The Saints Team" or something like that?
 
 All Administration positions help to validate new members into Discord.
 
-
 ### Crown Exchange Brokers - All Guilds
 Designated in Discord with this color.
 
 ### Grand Master Crafters/Crafters - All Guilds
 Designated in Discord with this color.
+
+# Ranks
+Knight, Paladin, ....
