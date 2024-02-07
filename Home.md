@@ -6,6 +6,12 @@ Sample pages for testing wiki format. Images and formatting to be added later.
 
 Access this wiki at https://github.com/jfchoii/saints2/wiki
 
+### Discord link
+Put link here
+
+## Guild Handbook (?)
+
+
 ## Table of Contents
 This might be optional as there is already a sidebar
 
