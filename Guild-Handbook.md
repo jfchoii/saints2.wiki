@@ -45,7 +45,9 @@ Dwell in an environment of trust
 
 ## Simply Stated Guild Rules
 
-The rules apply to **everyone **and they are Enforced.
+In detail: [[Guild Rules]]
+
+The rules apply to **everyone **and they are enforced.
 
 We wish we did not have to have rules and hope that someday we can throw them away, but until  that day: Learn them, respect them and enforce them. 
 
