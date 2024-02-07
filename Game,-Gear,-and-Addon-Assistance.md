@@ -24,9 +24,11 @@ This document describes the different types of game knowledge that is often requ
 
 It is also important to note that players come in a range of different playstyles, so when providing game advice, it is first important to understand their game goals and playstyle before providing recommendations.  For example, a progression meta would be completely inefficient if the player mostly played solo or PVP, etc.  Also worth noting is that players have vastly different time commitments to the game and ability or willingness to understand the intricacies of the game.  Essentially, it is important to note whether or not they are a casual gamer or have end game goals.
 
-Several sites already describe game mechanics very well.
 
 ## Game mechanics, builds and more
+
+Several sites already describe game mechanics very well.
+
 * [ESO University: Main](https://eso-u.com/) - probably the best guide for game mechanics and build advice available.  Great reviews on new sets as well.
 * [The Elder Scrolls Online - All About Mechanics Series!](https://xynodegaming.com/guides/allaboutmechanics/) - great site for dungeon, arena and trial mechanics.  Also has great non meta build ideas.
 * [Hack The Minotaur - MMO & RPG Game Guides, Builds & News](https://www.hacktheminotaur.com/) - has a little of everything.  I also like Hack’s non meta build ideas.  
@@ -48,6 +50,10 @@ Several sites already describe game mechanics very well.
 ### Parses (and more build ideas) - also great sources for PTS test results
 * [Liko](https://www.youtube.com/channel/UCuLGCNYH1t5DyQQ5tfU4Hdw) - great site for build and parses
 * [Skinny Cheeks](https://www.youtube.com/channel/UC9DsGeMufUbCTYQT0dPFZhA) - another great site for build and parses
+
+### Intro Videos
+* [ESO Character Build Checklist (Guide)](https://www.youtube.com/watch?v=Yv3xFK4Z0Qc) - Great into video by Dottz
+* [How to do a DPS Parse & Optimize Your Damage in ESO](https://dottzgaming.com/eso-guides/general/how-to-do-a-dps-parse-optimize-your-damage/) - Great video by Dottz to help increase DPS
 
 ## Addons
 * [Elder Scrolls Online AddOns](https://www.esoui.com/addons.php) - site with list of all ESO addons with download instructions and dependencies.  
@@ -128,7 +134,5 @@ Be flexible with game advice and understand the goals of the person you are help
 * Understand that everyone has different game objectives and time commitments which influence the build that they need
 * Be realistic and help the player set expectations
 
-### Intro Videos
-* [ESO Character Build Checklist (Guide)](https://www.youtube.com/watch?v=Yv3xFK4Z0Qc) - Great into video by Dottz
-* [How to do a DPS Parse & Optimize Your Damage in ESO](https://dottzgaming.com/eso-guides/general/how-to-do-a-dps-parse-optimize-your-damage/) - Great video by Dottz to help increase DPS
+
 
