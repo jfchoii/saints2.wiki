@@ -13,6 +13,7 @@ Planned and suggested edits:
 6. Find hosting so that we don't have to use the current URL tied to my github
 7. Edit text so it is less verbose and easy for members to read and navigate
 8. Remove redundant information, consolidate information
+9. Hype up the guild lottery & rewards for donations
 
 
 # Introduction
