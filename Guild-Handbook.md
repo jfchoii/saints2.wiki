@@ -47,11 +47,11 @@ Dwell in an environment of trust
 
 [[Guild Rules]]
 
-The rules apply to **everyone **and they are enforced.
+The rules apply to **everyone** and they are enforced.
 
 We wish we did not have to have rules and hope that someday we can throw them away, but until  that day: Learn them, respect them and enforce them. 
 
-**We enforce the [Bethesda Code of Conduct]https://bethesda.net/en/document/code-of-conduct) **\
+**We enforce the [Bethesda Code of Conduct](https://bethesda.net/en/document/code-of-conduct)**\
             **AND** we only use language that is used in the game dialog.
 
 More detail, mostly about guild chat and discord chat can be found in [[Guild Rules]]. 
@@ -60,7 +60,7 @@ More detail, mostly about guild chat and discord chat can be found in [[Guild Ru
 
 The very first step you can take to help yourself and that will show other members that you want to be a part of the community is to join Discord.  You don’t need to use voice or have headsets to benefit from your new discord server.  It is our communication hub for sharing information.  The process of joining is very simple, 
 
-For our members that cannot join us on Discord, We have a new document to help enable you to stay more current with updates, rankings and Events   \
+For our members that cannot join us on Discord, We have a new document to help enable you to stay more current with updates, rankings and Events: [[Guild News]].
 
 
 ## New to Guilds?
@@ -75,12 +75,12 @@ No problem, you should find a few answers to the basics here,.
 An outstanding guild hall with more amenities than you can imagine ([[Guild Home]]) \
 A helpful management team (][Jobs Held]])  \
 A helpful and extremely friendly community \
-A Crown Exchange Program [Crown Exchange](https://docs.google.com/document/u/0/d/12pdtGuxgblC3QLYpwusw2w2sUNJwt43xOQNeET8pi84/edit) \
-Sales Help ([[Sales Handbook]]) \
+A Crown Exchange Program: See [[Crown Exchange]] \
+Sales Help: See [[Sales Handbook]] \
 Crafting Services 
-Game and Gear Assistance ([[Game and Gear Assistance]]) \
-Events every week  \
-> (Discord: category=Events/event-announcements) and (Discord: category=Events/events-impromptu) or [Guild News](Guild-News) \
+[[Game and Gear Assistance]] \
+Events every week \
+> See (Discord: category=Events/event-announcements) and (Discord: category=Events/events-impromptu) or [Guild News](Guild-News) \
 Vampire or Werewolf Bites (Discord Category Guild Services/bite-me channel) 
 
 Free Awards and Prizes every week, approximate value of 1 million  \
