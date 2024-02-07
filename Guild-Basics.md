@@ -5,8 +5,6 @@ https://docs.google.com/document/d/1Ly6wXKiiUq8jVv2ID26xzYmwmVPCzhIiVFdzvaT89xw/
 
 > “Tell me and I forget, teach me and I may remember, involve me and I learn.”  ― Benjamin Franklin 
 
-# Guild Basics
-
 This Guide covers the basics of guild interaction with Guild Chat, Guild Store and Guild Bank.
 
 
