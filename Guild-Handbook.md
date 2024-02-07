@@ -33,7 +33,7 @@ Revised 5/7/22
 Welcome! We are glad you are here and would love to share a little insight about your new community. \
 ** 
 
-##Guild Philosophy 
+### Guild Philosophy 
 
 Always remember you are playing with real people - Don’t hide behind a screen \
 Everyone deserves the same respect and friendliness that you want \
