@@ -25,7 +25,7 @@ This might be optional as there is already a sidebar
 1. [[Guild Basics]]
 2. [[Guild Rules]]
 
-### Selling
+### [[Sales Handbook]]
 
 ### Benefits
 
