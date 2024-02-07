@@ -8,9 +8,11 @@ Planned and suggested edits:
 1. Import contents of Google docs into wiki
 2. Find a nice theme
 3. (Need help with this) Host images offsite (Imgur or other) for linking in the pages 
-4. Restore formatting where relevant (Like in [[Crown Exchange]] for example)
+4. Restore formatting where relevant (Like in [[Crown Exchange]], for example)
 5. Restructure documentation to emphasize trading help and assistance (addons, pricing, farming, flipping, crafting, etc)
 6. Find hosting so that we don't have to use the current URL tied to my github
+7. Edit text so it is less verbose and easy for members to read and navigate
+8. Remove redundant information, consolidate information
 
 
 # Introduction
@@ -28,6 +30,11 @@ Progression is a step by step process where you become more informed, more skill
 
 With you in mind, we have created a [[Step by Step Guide]] for you to follow to help your progression to be fun and challenging.
 
+## [[Guild News]]
+
+## Information
+### [[Guild Handbook]]
+### [[Sales Handbook]]
 
 ## Discord
 Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  
@@ -37,7 +44,7 @@ Invite link here: https://discord.gg/8KybyjS
 ## Overview
 
 
-## [Guild Handbook](Guild-Handbook)
+
 
 <!---
 ## Table of Contents
