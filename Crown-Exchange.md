@@ -142,7 +142,7 @@ All Brokers will receive a 2% commission for every Crown Exchange transaction br
 
 If you would like to be trained as a Broker, please send a message to  @cookstagames, the Crown Exchange officials. Training is easy and any guild member is welcomed to train!
 
-### FAQs 
+## FAQ
 
 **_I have read the rules, but I still have questions, what do I do?_** \
 If you have any questions, feel free to message @cookstagames, your friendly Crown Exchange officials or post your questions on the #crown-chat channel! Any suggestions are welcome too!
