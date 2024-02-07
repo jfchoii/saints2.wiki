@@ -1,37 +1,34 @@
 Revised 8/22/21
 
 
-All experts were once beginners.
-“Tell me and I forget, teach me and I may remember, involve me and I learn.”  ― Benjamin Franklin 
+### All experts were once beginners.
 
+> “Tell me and I forget, teach me and I may remember, involve me and I learn.”  ― Benjamin Franklin 
 
+# Guild Basics
 
-Guild Basics
-
-		
 This Guide covers the basics of guild interaction with Guild Chat, Guild Store and Guild Bank.
 
 
 
-Guild Chat 
- How to talk in Guild Chat
-Every person in the game can belong to a maximum of 5 guilds.  The first task is to find out the numerical order of your guild that you want to chat with.
-Press G and then press the down arrow to the right of the displayed guild name.
- 
+# Guild Chat 
+## 1. How to talk in Guild Chat
 
-You will see an image similar to the above, depending on the number of guilds that you are a member of.  Note that St Elsweyr is in place 1, then Vis-deVis is in place 2 and St Greymoor is in place 3 and so on.  For our purposes let us say that we want to type in the guild chat of St Elsweyr.
+Every person in the game can belong to a maximum of 5 guilds.  The first task is to find out the numerical order of your guild that you want to chat with. \
+Press G and then press the down arrow to the right of the displayed guild name. \
+(Image)
 
+You will see an image similar to the above, depending on the number of guilds that you are a member of.  Note that St Elsweyr is in place 1, then Vis-deVis is in place 2 and St Greymoor is in place 3 and so on.  For our purposes let us say that we want to type in the guild chat of St Elsweyr. \
+Go to your chat window and type /g1  (where 1 is the guild numerical order above) and press enter. \
+(Image)
 
-
-Go to your chat window and type /g1  (where 1 is the guild numerical order above) and press enter.
-
-
-The chat window will change to the corresponding guild like the following:
+The chat window will change to the corresponding guild like the following: \
+(Image)
 
 When you see the name of the correct guild, you may start chatting with other members and will be able to see what they are saying to you.
 
 
- How to use the Guild Bank
+## 1. How to use the Guild Bank
 The guild bank may only be used to deposit either gold for donations or to deposit items for donations.  You will receive guild credits (Another document) if you make donations.  You may not make withdrawals from St Elsweyr until such time that you might reach an appropriate rank that you would need to be appointed to.  This is customary for most trading guilds because large amounts of gold are stored in order to make weekly bids and valuable items are stored in which will be used to resell, for auctions or for awards and prizes.
  First you must go to a local bank in any city within any country in the game.
 Step up to the bank teller and press E to interact.
