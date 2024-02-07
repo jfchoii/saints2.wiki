@@ -32,10 +32,11 @@ To buy crowns through our guild, first determine which item you would like to bu
 
 To place an order, go to the #crown-exchange channel. Please scroll up and read the message, including what the current range of what the exchange rates are. 
 
-Our guild sets a competitive range of rates that Buyers may choose (any rate between the range is acceptable but must not be higher or lower than the range set by the guild). Use the following format to request a Crown Exchange order: \
+Our guild sets a competitive range of rates that Buyers may choose (any rate between the range is acceptable but must not be higher or lower than the range set by the guild). Use the following format to request a Crown Exchange order: 
 
-> @Exchange @Broker Ezabi the Banker / 5,000 crowns / 5,000,000 gold/ @buyername (rate 1000:1) \
-<!-- Needs text color formatting -->
+> @Exchange @Broker Ezabi the Banker / 5,000 crowns / 5,000,000 gold/ @buyername (rate 1000:1) 
+
+Note: Needs text color formatting 
 
 This format can be understood as follows: 
 - @Exchange - **This sends out a message to all crown sellers that a request has been posted 
