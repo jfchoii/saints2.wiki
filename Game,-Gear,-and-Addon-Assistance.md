@@ -26,7 +26,7 @@ It is also important to note that players come in a range of different playstyle
 
 Several sites already describe game mechanics very well.
 
-### Game mechanics, builds and more
+## Game mechanics, builds and more
 * [ESO University: Main](https://eso-u.com/) - probably the best guide for game mechanics and build advice available.  Great reviews on new sets as well.
 * [The Elder Scrolls Online - All About Mechanics Series!](https://xynodegaming.com/guides/allaboutmechanics/) - great site for dungeon, arena and trial mechanics.  Also has great non meta build ideas.
 * [Hack The Minotaur - MMO & RPG Game Guides, Builds & News](https://www.hacktheminotaur.com/) - has a little of everything.  I also like Hack’s non meta build ideas.  
@@ -49,7 +49,7 @@ Several sites already describe game mechanics very well.
 * [Liko](https://www.youtube.com/channel/UCuLGCNYH1t5DyQQ5tfU4Hdw) - great site for build and parses
 * [Skinny Cheeks](https://www.youtube.com/channel/UC9DsGeMufUbCTYQT0dPFZhA) - another great site for build and parses
 
-### Addons
+## Addons
 * [Elder Scrolls Online AddOns](https://www.esoui.com/addons.php) - site with list of all ESO addons with download instructions and dependencies.  
 * [Minion - Premier AddOn Management](https://minion.mmoui.com/) - Minion download link
 * [Must Have ESO Addons - Alcast's ESO Addons List](https://alcasthq.com/eso-alcast-addon-list/) - Good overview and recommended addons
