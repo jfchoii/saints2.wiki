@@ -9,7 +9,7 @@ Access this wiki at https://github.com/jfchoii/saints2/wiki
 ### Discord link
 Put link here
 
-## Guild Handbook (?)
+## [Guild Handbook](Guild-Handbook)
 
 
 ## Table of Contents
