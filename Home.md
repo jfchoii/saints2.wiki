@@ -32,10 +32,11 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 
 ## [[Guild News]]
 
-## Information
-### [[Guild Handbook]]
-### [[Ranks and Roles]]
-### [[Sales Handbook]]
+## Links
+### Information
+- [[Guild Handbook]]
+- [[Ranks and Roles]]
+- [[Sales Handbook]]
 ### Benefits
 - [[Guild Home]]
 - [[Crown Exchange]]
