@@ -13,11 +13,11 @@
 1. [[Guild Basics]]
 1. [[Guild Rules]]
 
+## Guild Resources
+[Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing)
 
 ## Trading and Gaming
 [[Sales Handbook]] \
 [[Game, Gear, and Addon Assistance]] \
 [[Crown Exchange]]
 
-## Resources
-[Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing)
