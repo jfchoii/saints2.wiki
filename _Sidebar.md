@@ -11,3 +11,6 @@
 ## Guilds
 1. [Guild Basics](Guild-Basics)
 2. [Guild Rules](Guild-Rules)
+
+## Resources
+[Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing)
