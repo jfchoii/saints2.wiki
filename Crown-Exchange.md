@@ -69,7 +69,7 @@ To ensure that the Crown Exchange remains scam-free for our guild members, Broke
 
 
 ![alt_text](images/image2.png "image_tooltip")
- \
+
 
 ## BUYERS 
 
@@ -82,13 +82,13 @@ Our guild sets a competitive range of rates that Buyers may choose (any rate bet
 > **@Exchange @Broker Ezabi the Banker / 5,000 crowns / 5,000,000 gold/ @buyername (rate 1000:1) \
 
 This format can be understood as follows: 
-- @Exchange - **This sends out a message to all crown sellers that a request has been posted \
-- @Broker - **This sends out a message to all brokers that a request has been posted \
-- Ezabi the Banker **-  This is the item being requested from the buyer \
-- 5,000 crowns **-  This is the amount of crowns that the item costs \
-- 5,000,000 gold **-  This is the gold value of the item (Total crowns X Exchange Rate) \
-- @buyername  **-  This is the name of the buyer that wants to purchase the item & has posted the request \
-- (rate 1000:1) **-  This is the rate of exchange that will be used*** \
+- @Exchange - **This sends out a message to all crown sellers that a request has been posted 
+- @Broker - **This sends out a message to all brokers that a request has been posted 
+- Ezabi the Banker **-  This is the item being requested from the buyer 
+- 5,000 crowns **-  This is the amount of crowns that the item costs 
+- 5,000,000 gold **-  This is the gold value of the item (Total crowns X Exchange Rate) 
+- @buyername  **-  This is the name of the buyer that wants to purchase the item & has posted the request 
+- (rate 1000:1) **-  This is the rate of exchange that will be used*** 
 
 *Remember to put your rate at the _end_ of the request so that it’s easier for the Broker to confirm the right amount and rate.*
 
@@ -144,7 +144,7 @@ If you would like to be trained as a Broker, please send a message to  @cookstag
 
 ### FAQs 
 
-_I have read the rules, but I still have questions, what do I do?_** \
+**_I have read the rules, but I still have questions, what do I do?_** \
 If you have any questions, feel free to message @cookstagames, your friendly Crown Exchange officials or post your questions on the #crown-chat channel! Any suggestions are welcome too!
 
 **_I’m not interested in anything to do with Crown Exchange. How do I stop getting notifications for this part of the server?_** \
