@@ -4,6 +4,9 @@ https://docs.google.com/document/d/1Ya--wxek0lmDgQUdEcC-dWvPwt0e-BrkUMx_tGn1Pik/
 
 1/14/23
 
+# Ranks
+Knight, Paladin, ....
+
 ### General Managers 
 
 * Coach1113 - St Blackwood Guild (GM) and Founder
@@ -40,6 +43,3 @@ Designated in Discord with this color.
 
 ### Grand Master Crafters/Crafters - All Guilds
 Designated in Discord with this color.
-
-# Ranks
-Knight, Paladin, ....
