@@ -34,7 +34,7 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 
 ## Information
 ### [[Guild Handbook]]
-### [Members and Team](Jobs Held)
+### [[Ranks and Roles]]
 ### [[Sales Handbook]]
 ### Benefits
 - [[Guild Home]]
