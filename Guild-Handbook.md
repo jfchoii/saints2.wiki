@@ -45,7 +45,7 @@ Dwell in an environment of trust
 
 ## Simply Stated Guild Rules
 
-In detail: [[Guild Rules]]
+[[Guild Rules]]
 
 The rules apply to **everyone **and they are enforced.
 
@@ -54,7 +54,7 @@ We wish we did not have to have rules and hope that someday we can throw them aw
 **We enforce the [Bethesda Code of Conduct]https://bethesda.net/en/document/code-of-conduct) **\
             **AND** we only use language that is used in the game dialog.
 
-More detail, mostly about guild chat and discord chat can be found here: 
+More detail, mostly about guild chat and discord chat can be found in [[Guild Rules]]. 
 
 ## Join us on [Discord](Discordlinkhere)
 
