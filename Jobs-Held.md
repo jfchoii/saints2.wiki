@@ -2,6 +2,8 @@ https://docs.google.com/document/d/1Ya--wxek0lmDgQUdEcC-dWvPwt0e-BrkUMx_tGn1Pik/
 
 JOBS/Contacts Held in the Guilds
 
+EN: Edit colors
+
 1/14/23
 
 General Managers 
