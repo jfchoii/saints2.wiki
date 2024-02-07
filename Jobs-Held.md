@@ -6,7 +6,7 @@ EN: Edit colors
 
 1/14/23
 
-General Managers 
+### General Managers 
 
 * Coach1113 - St Blackwood Guild (GM) and Founder
 * 	Librapondo (Libra) - St Greymoor Guild (GM) and Founder
@@ -19,7 +19,7 @@ General Managers
 * Epohtherekab - Alternate GM, supports all guild functions
 
 
-Executive Council
+### Executive Council
 * Jedu (Events)
 * GameMom  (Sales and Pricing)
 * Cookstagames (Crown Exchange)
@@ -27,19 +27,19 @@ Executive Council
 * Winterboss (All guild functions)
 * Luces (Discord and Crown Exchange)
 	
-Officers
+### Officers
 * Waerwolfe (Lottery and St Elsweyr Ranks)
 * Narsters (Website & Reporting Support)
 
-Event Leaders
+### Event Leaders
 * @cococrafter
 
 
 All Administration positions help to validate new members into Discord.
 
 
-Crown Exchange Brokers - All Guilds \
+### Crown Exchange Brokers - All Guilds
 Designated in Discord with this color.
 
-Grand Master Crafters/Crafters - All Guilds \
+### Grand Master Crafters/Crafters - All Guilds
 Designated in Discord with this color.
