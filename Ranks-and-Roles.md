@@ -5,7 +5,10 @@ https://docs.google.com/document/d/1Ya--wxek0lmDgQUdEcC-dWvPwt0e-BrkUMx_tGn1Pik/
 1/14/23
 
 # Ranks
-Knight, Paladin, ....
+Page, Squire, Crusader - Progression
+
+(Ranks and lottery tickets)
+(Ranks and privileges)
 
 # Guild Leaders and Officers
 ### General Managers 
