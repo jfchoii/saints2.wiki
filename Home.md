@@ -11,7 +11,7 @@ Put link here
 
 ## [Guild Handbook](Guild-Handbook)
 
-
+<!---
 ## Table of Contents
 This might be optional as there is already a sidebar
 
@@ -36,3 +36,4 @@ This might be optional as there is already a sidebar
 ### Reference
 1. [[Game,-Gear, and Addon Assistance]]
 2. Contacts
+--->
