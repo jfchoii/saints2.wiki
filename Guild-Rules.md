@@ -2,8 +2,6 @@ Revised 10/26/21
 
 https://docs.google.com/document/d/1rp_pVRRXvZ2BXGOiyGOW-onJpkdIC58iPyMuOpVEZUk/edit
 
-
-# RULES
 	
 ## VIOLATION OF GUILD RULES OR GUILD REQUIREMENTS IS GROUNDS FOR REMOVAL.
 
