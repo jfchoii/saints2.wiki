@@ -1,5 +1,10 @@
 https://docs.google.com/document/d/1EAx4SVqxwTYutW0G3l1aXTcSWsLFPjNdxm7Oq2R1C38/edit
 
+## Monster Lottery
+(2/6/2024)\
+You have until trader flip on Tuesdays to purchase your tickets. If you buy tickets right now they will not count until the next lottery, next week!
+Anyways, the tickets are 1000g each and you can buy as many as you want. Just make a donation to the guild bank of your choice. The donation MUST end in a 1 to count. So, for example, if you want to buy 50 tickets, you donate 50,001g to the guild bank!
+
 ## Trader Flip
 Trader flip occurs every Tuesday at 3:00 pm EST or EDT depending on  daylight savings time.  Every week, guilds must place blind bids and wait until this time to find out if they got a trader.  It is commonly called Trader Flip because this is when Guild’s traders can change locations and flip around.   
 
