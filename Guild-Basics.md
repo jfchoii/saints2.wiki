@@ -28,7 +28,7 @@ The chat window will change to the corresponding guild like the following: \
 When you see the name of the correct guild, you may start chatting with other members and will be able to see what they are saying to you.
 
 
-### 1. How to use the Guild Bank
+### 2. How to use the Guild Bank
 The guild bank may only be used to deposit either gold for donations or to deposit items for donations.  You will receive guild credits (Another document) if you make donations.  You may not make withdrawals from St Elsweyr until such time that you might reach an appropriate rank that you would need to be appointed to.  This is customary for most trading guilds because large amounts of gold are stored in order to make weekly bids and valuable items are stored in which will be used to resell, for auctions or for awards and prizes.
 
 First, you must go to a local bank in any city within any region in the game. \
@@ -49,7 +49,7 @@ When you select the guild bank, you will see the following:
 1. Click on R to deposit currency
 
 
-## 1. How to use the Guild Store
+### 3. How to use the Guild Store
 
 When you have selected the guild store, you will see the following choices on the top right: **Browse**, **Sell**, or See your current **Listings**.
 
