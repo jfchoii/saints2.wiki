@@ -164,9 +164,9 @@ There is no pass or fail here - it is multiple choice and you can’t move to th
 If you take a quiz, then you have learned what is necessary to become a True Saint and can now go through the Rite of Passage!  Contact any officer in discord or in game to schedule this elite and fun event and find out what is in the guild hall basement, (dungeon)!
 
 
-    ** \
-**Remember this ...** \
-_ \
-If you find yourself getting closer to the bottom, stand tall and take the initiative to improve and get help. Members that are visibly trying to improve are never removed. We want to help you help yourself and to be successful.  \
+
+**Remember this ...** 
+
+> If you find yourself getting closer to the bottom, stand tall and take the initiative to improve and get help. Members that are visibly trying to improve are never removed. We want to help you help yourself and to be successful.  \
  \
-_**Please read our [[Sales Handbook]]
+ _**Please read our [[Sales Handbook]]
