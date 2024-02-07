@@ -2,6 +2,9 @@
 
 Introduction
 
+## Discord
+Please join us if you can.  There are many resources in Discord that will come in handy. You do not need to have a headset or talk in Discord - it is mostly just typing if you want and reading, if you can.  Click on the invite link here: https://discord.gg/8KybyjS
+
 ## To New Members
 A warm welcome to you, friend! We are very happy you have joined us and we look forward to enjoying the game and guilds with you.
 
@@ -18,9 +21,6 @@ With you in mind, we have created a [[Step by Step Guide]] for you to follow to 
 Sample pages for testing wiki format. Images and formatting to be added later.
 
 Access this wiki at https://github.com/jfchoii/saints2/wiki
-
-### Discord link
-Put link here
 
 ## [Guild Handbook](Guild-Handbook)
 
