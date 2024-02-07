@@ -9,11 +9,12 @@
 ## Guild News (Link?)
 
 ## Guilds
-1. [Guild Basics](Guild-Basics)
-2. [Guild Rules](Guild-Rules)
+1. [[Guild Handbook]]
+1. [[Guild Basics]]
+1. [[Guild Rules]]
 
 
-## Information
+## Trading and Gaming
 [[Sales Handbook]] \
 [[Game, Gear, and Addon Assistance]] \
 [[Crown Exchange]]
