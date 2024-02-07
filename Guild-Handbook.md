@@ -22,9 +22,12 @@ Conversion notes:
 
 Revised 5/7/22
 
+:warning: EN: Where are ranks?
+
 > "There is no power for change greater than a community discovering what it cares about." – Margaret J. Wheatley
 
-**Welcome! We are glad you are here and would love to share a little insight about your new community.** 
+**Welcome! We are glad you are here and would love to share a little insight about your new community.**
+ 
 
 ## Quick links
 * [Discord](Link to discord)
