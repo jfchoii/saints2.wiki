@@ -12,7 +12,7 @@
 1. [[Guild Handbook]]
 1. [[Guild Basics]]
 1. [[Guild Rules]], [[Absences]]
-1. [Ranks](Jobs-Held#Ranks), [[Jobs Held]]
+1. [[Members and Team]]
 
 ## Guild Resources
 [Contribution Calculator](https://docs.google.com/spreadsheets/d/18EE3hyYQJPFLcVFTjxABhpEym1-dqKtglReXqezndN0/edit?usp=sharing)
