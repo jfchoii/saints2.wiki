@@ -33,7 +33,7 @@ The guild bank may only be used to deposit either gold for donations or to depos
 
 First, you must go to a local bank in any city within any region in the game. \
 Step up to the bank teller and press E to interact. You will have three choices: 
-1. Open you own personal bank options 
+1. Open your own personal bank options 
 1. Open the guild bank options 
 1. Open the guild bank store options 
 
