@@ -7,7 +7,7 @@ https://docs.google.com/document/d/1Ya--wxek0lmDgQUdEcC-dWvPwt0e-BrkUMx_tGn1Pik/
 # Ranks
 Knight, Paladin, ....
 
-# Officers
+# Jobs Held
 ### General Managers 
 
 * Coach1113 - St Blackwood Guild (GM) and Founder
