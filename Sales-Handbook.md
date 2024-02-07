@@ -112,18 +112,16 @@ https://alcasthq.com/eso-crafting-writs-guide/  and also has advice on assigning
 champion points.
 
 Crafting Certification:
-1. Once you reach lvl 6 see Millenith, Danel Telleno  and Felarian to start the quests to begin your certification
+1. Once you reach lvl 6 see Millenith, Danel Telleno, and Felarian to start the quests to begin your certification Millenith can certify you in Blacksmithing, Clothier and Woodworking and can be found in the Fighters Guild in your starting city based on your alliance. Danel can cerfify you in Enchanting, Alchemy and Provisioning and is located in your starter city at the Mages Guild. Felarian can cerfify you in Jewelry at level 7 and is located outside the crafting district in the city of Alinor, in Summerset. 
 
-  - Millenith can certify you in Blacksmithing, Clothier and Woodworking and can be found in the Fighters Guild in your starting city based on your alliance
-    A. Alliance Starting Cities:
+Alliance Starting Cities:
 	   1. for Aldmeri Dominion Pact - Auridon (Vulkhel Guard)
-               2. for Daggerfall Pact- Davon's Watch
+           2. for Daggerfall Pact- Davon's Watch
   	   3. for Ebonheart Pact- Deshaan   
-  - Danel can cerfify you in Enchanting, Alchemy and Provisioning and is located in your      starter city at the Mages Guild
-  - Felarian can cerfify you in Jewelry at level 7 and is located outside the crafting district in the city of Alinor, in Summerset
 
-Gear Delving
+## Gear Delving
 Sellable gear can be obtained by defeating world bosses, delves, dolmens and public dungeons.  However, the trick is to find the set and pieces that are most valuable.  If you have not reached level CP160 yet, this is not the best way to try to make gold.  There is very little demand for gear less than this level.
+
 - Delve bosses have a chance to drop a waist or feet set piece from the zone they are located in.
 - Overland group bosses have a 100% chance to drop head, chest, legs, or weapon set piece from the zone they are located in.
 - Public dungeon bosses have a chance to drop a shoulder, hand, or weapon set piece from the zone they are located in.
@@ -131,41 +129,41 @@ Sellable gear can be obtained by defeating world bosses, delves, dolmens and pub
 - Each boss also has a small chance to drop a unique set piece. Unique pieces are always blue quality.
 Overland sets drop quality varies from green to purple.
 
-Valuable Overland Sets are variable depending on trends, game updates and trends.
-Mother’ Sorrow - Deshaan 
-	Briarheart - Wrothgar
+Valuable Overland Sets are variable depending on trends, game updates and trends. Some examples include
+* Mother’ Sorrow - Deshaan 
+* Briarheart - Wrothgar
 
-	Find the trending sets per websites that stay on top of game updates like Alcast,
-	Skinnycheeks, Liko, Dots, etc.
-	Be sure to look at PVP meta builds on these sites also.  
-Tip: Pay attention to trends!  The game is constantly changing specifications which can affect  the gear and value.
-	Traits are a reasonable consideration also:
-		Divine for Magic for PVE
-Impenetrable and well-fitted for PVP
-Theory crafting ESO by Jinks in his discord server is a good source of trending PVP
-	gear sets.  https://discord.gg/6j4zTkzV
-ESOU has a good game theory, build and detail explanations https://discord.gg/esou
-Tip: If a dungeon is empty, chances are the drops are not that valuable.
+Find the trending sets per websites that stay on top of game updates like Alcast,Skinnycheeks, Liko, Dots, etc. Be sure to look at PVP meta builds on these sites also.  
 
-Thieving
+> Tip: Pay attention to trends!  The game is constantly changing specifications which can affect  the gear and value.
+
+Traits are a reasonable consideration also:
+* Divine for PVE
+* Impenetrable and well-fitted for PVP
+
+Theory crafting ESO by Jinks in his discord server is a good source of trending PVP gear sets. https://discord.gg/6j4zTkzV \
+ESOU has a good game theory, build and detail explanations https://discord.gg/esou \
+> Tip: If a dungeon is empty, chances are the drops are not that valuable.
+
+## Thieving
 Tip:  The best way to maximize your efficiency as a criminal in ESO is to pursue and completely fill out your Dark Brotherhood, Thieves Guild, and Legerdemain skill lines. Here are the most important skills you can take:
 
-Trafficker (Legerdemain): Allows you to sell and launder additional goods, up to 180% of the default value (at Rank IV), equating  to 140 total sales and 140 total launders per day.
-Light Fingers (Legerdemain): Increases the chance of successfully pickpocketing an NPC, up to a 50% increase (at Rank IV).
-Locksmith (Legerdemain): Increases your odds of picking a lock, up to 70% (at Rank IV).
-Scales of Pitiless Justice (Dark Brotherhood): Decreases Bounty after picking a lock, up to 70% (at Rank IV), and Heat from a witnessed murder or assault by up to 50% (at Rank IV).
-Padomaic Sprint (Dark Brotherhood): Makes you move up to 30% faster for 12 seconds after you assassinate an NPC (at Rank IV).
-Haggling (Thieves Guild): Gives you up to 10% in increased profits from fenced items (at Rank IV).
-Clemency (Thieves Guild): Adds a dialogue option to temporarily let you off the hook with guards if you are accosted by one.  Lasts for 1 minute.  Only works once per day.
-Swiftly Forgotten (Thieves Guild): (At Rank IV) makes Bounty disappear at a rate of 115 every 3 minutes and makes Heat disappear at a rate of 64 every 3 minutes.
-Dark Stalker (Vampirism): Lets you ignore movement speed penalty while sneaking. Also lets you enter stealth 50% more quickly at night.
+* Trafficker (Legerdemain): Allows you to sell and launder additional goods, up to 180% of the default value (at Rank IV), equating  to 140 total sales and 140 total launders per day.
+* Light Fingers (Legerdemain): Increases the chance of successfully pickpocketing an NPC, up to a 50% increase (at Rank IV).
+* Locksmith (Legerdemain): Increases your odds of picking a lock, up to 70% (at Rank IV).
+* Scales of Pitiless Justice (Dark Brotherhood): Decreases Bounty after picking a lock, up to 70% (at Rank IV), and Heat from a witnessed murder or assault by up to 50% (at Rank IV).
+* Padomaic Sprint (Dark Brotherhood): Makes you move up to 30% faster for 12 seconds after you assassinate an NPC (at Rank IV).
+* Haggling (Thieves Guild): Gives you up to 10% in increased profits from fenced items (at Rank IV).
+* Clemency (Thieves Guild): Adds a dialogue option to temporarily let you off the hook with guards if you are accosted by one.  Lasts for 1 minute.  Only works once per day.
+* Swiftly Forgotten (Thieves Guild): (At Rank IV) makes Bounty disappear at a rate of 115 every 3 minutes and makes Heat disappear at a rate of 64 every 3 minutes.
+* Dark Stalker (Vampirism): Lets you ignore movement speed penalty while sneaking. Also lets you enter stealth 50% more quickly at night.
 
 
 
 
-Flipping
+## Flipping
 Flipping is the process of purchasing items at a given price (usually lower than market value) and then subsequently re-selling these same items for more, resulting in a net gain in gold.
-TIP: This is an advanced method of selling and is not recommended for beginners just learning to sell.
+> TIP: This is an advanced method of selling and is not recommended for beginners just learning to sell.
 
 Flipping takes money to make money.  It requires a good knowledge of the market and prices.  It always has the risk of losing money if you are not careful.  It takes time to travel from one location to the next searching for bargains.  However, it can provide profits if you are wise to the ways.
 
